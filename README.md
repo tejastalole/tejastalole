@@ -1,122 +1,305 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1BAEE1,0D1B2A&height=200&section=header&text=Tejas%20Talole&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20ERPNext%20Developer&descAlignY=58&descColor=a0d8ef&animation=fadeIn" width="100%"/>
+ <div align="center">
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=1BAEE1&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Tejas+Talole!+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%94%A5;Python+%7C+Django+%7C+ERPNext+%7C+Flask;Building+cool+projects+daily+%F0%9F%9A%80" alt="Typing SVG" />
-</h1>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=TEJAS%20TALOLE&fontSize=64&fontColor=FFFFFF&stroke=00D9FF&strokeWidth=1&animation=fadeIn&color=0:080B18,50:101B35,100:31245D" width="100%"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tejastalole&label=Profile%20Views&color=1BAEE1&style=flat-square" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/tejastalole?label=Followers&style=flat-square&color=1BAEE1" alt="followers" />
-  <img src="https://img.shields.io/badge/Focus-ERPNext%20%26%20Web%20Dev-1BAEE1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Location-Pune%2C%20India-0D1B2A?style=flat-square" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Python+Developer+%7C+ERPNext+Engineer;Generative+AI+%7C+LLMs+%7C+RAG;Building+Intelligent+Digital+Experiences;Turning+Ideas+Into+Real+Applications" />
 
 <br/>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" />
-</p>
+<a href="https://github.com/tejastalole">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/tejas-talole/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:tejastalole7@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-## 🧑‍💻 About Me
+<br/><br/>
 
-<br/>
+<img src="https://komarev.com/ghpvc/?username=tejastalole&style=for-the-badge&color=00D9FF&label=VISITORS"/>
+<img src="https://img.shields.io/github/followers/tejastalole?style=for-the-badge&color=7C3AED&label=COMMUNITY"/>
 
-| | |
-|---|---|
-| 🎯 **Mission** | Turning Coffee Into Scalable Web Apps & Providing Optimized Solutions Through ERPNext |
-| 💼 **Role** | Full Stack Web Developer & ERPNext Developer |
-| 🧠 **Stack** | Python • Django • Flask • HTML • CSS • JS • ERPNext • Frappe • MongoDB • SQL |
-| 🔭 **Exploring** | Next.js • REST APIs • OpenAI Tools |
-| 📫 **Email** | tejastalole7@gmail.com |
-| 🌐 **LinkedIn** | [linkedin.com/in/tejas-talole](https://www.linkedin.com/in/tejas-talole/) |
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,jquery,bootstrap,python,django,flask,mongodb,mysql,git,vscode&theme=dark&perline=7" />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ERPNext-1BAEE1?style=for-the-badge&logo=framer&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180px" src="https://github-readme-stats.vercel.app/api?username=tejastalole&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1B2A&title_color=1BAEE1&icon_color=1BAEE1&text_color=ffffff&border_radius=10" />
-  &nbsp;
-  <img height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejastalole&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1B2A&title_color=1BAEE1&text_color=ffffff&border_radius=10" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=tejastalole&theme=tokyonight&hide_border=true&background=0D1B2A&ring=1BAEE1&fire=1BAEE1&currStreakLabel=1BAEE1&border_radius=10" />
 </div>
 
 ---
 
-## 📈 Activity Graph
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejastalole&theme=tokyo-night&area=true&hide_border=true&bg_color=0D1B2A&color=1BAEE1&line=1BAEE1&point=ffffff&area_color=1BAEE1" width="100%"/>
-</p>
+### ABOUT THE DEVELOPER
+
+**I don't just write code. I build solutions.**
+
+</div>
+
+I'm **Tejas Talole**, a Python Developer, ERPNext/Frappe Developer and Generative AI enthusiast with an academic background in Artificial Intelligence and Machine Learning.
+
+My focus is building intelligent applications, scalable backend systems, enterprise solutions and automation workflows.
+
+```python
+class TejasTalole:
+
+    name = "Tejas Talole"
+    role = "Python & AI Developer"
+    location = "Pune, India"
+
+    expertise = [
+        "Python Development",
+        "ERPNext / Frappe",
+        "Backend Engineering",
+        "Generative AI",
+        "LLMs & RAG",
+        "Application Automation"
+    ]
+
+    currently_exploring = [
+        "LangChain",
+        "AI Agents",
+        "Advanced RAG",
+        "LLM Applications"
+    ]
+
+    def mission(self):
+        return "Build technology that solves real problems."
+```
 
 ---
 
-## 🏆 GitHub Trophies
+<div align="center">
 
+## ⚡ TECHNOLOGY ECOSYSTEM
+
+*My development toolkit.*
+
+</div>
+
+<details open>
+<summary><b>🐍 Programming & Full Stack Development</b></summary>
+<br/>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tejastalole&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,django,flask,bootstrap&theme=dark&perline=9"/>
 </p>
+</details>
+
+<details open>
+<summary><b>🤖 Generative AI & LLM Engineering</b></summary>
+<br/>
+<p align="center">
+<img src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative_AI-111827?style=for-the-badge&logo=google&logoColor=4285F4"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-312E81?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
+</details>
+
+<details open>
+<summary><b>⚙️ Enterprise Development & Databases</b></summary>
+<br/>
+<p align="center">
+<img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Frappe-00AEEF?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,linux,vscode&theme=dark"/>
+<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-334155?style=for-the-badge"/>
+</p>
+</details>
 
 ---
 
-## 📱 Connect With Me
+<div align="center">
 
-<p align="center">
-  <a href="mailto:tejastalole7@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/tejas-talole/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://beacons.ai/tejastalole">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+## 🚀 PROJECT SHOWCASE
+
+*Ideas transformed into working applications.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🤖 AI DOCUMENT INTELLIGENCE
+
+<img src="https://img.shields.io/badge/GENERATIVE_AI-7C3AED?style=flat-square"/>
+
+</div>
+
+A RAG-based chatbot that allows users to upload documents and ask questions using contextual retrieval and LLM responses.
+
+**Features**
+- Document processing
+- Context retrieval
+- AI-generated answers
+- API-based architecture
+
+**Stack:** Python · FastAPI · Streamlit · RAG · LLM
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🍽️ RESTAURANT AI GENERATOR
+
+<img src="https://img.shields.io/badge/LLM_APPLICATION-0891B2?style=flat-square"/>
+
+</div>
+
+An AI application that generates restaurant names and cuisine-specific menu suggestions through sequential LLM workflows.
+
+**Features**
+- Restaurant name generation
+- Cuisine-based menu generation
+- Structured AI responses
+- Interactive interface
+
+**Stack:** Python · LangChain · Groq · Streamlit
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 💬 AI CHAT ASSISTANT
+
+<img src="https://img.shields.io/badge/AI_APPLICATION-2563EB?style=flat-square"/>
+
+</div>
+
+A conversational AI application with persistent chat history and database-backed conversations.
+
+**Features**
+- LLM API integration
+- Multiple conversations
+- Persistent message history
+- SQLite storage
+
+**Stack:** Python · OpenAI API · Streamlit · SQLite
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### ⚙️ ENTERPRISE ERP SOLUTIONS
+
+<img src="https://img.shields.io/badge/ERP_DEVELOPMENT-059669?style=flat-square"/>
+
+</div>
+
+Custom ERPNext development focused on business automation and enterprise workflows.
+
+**Features**
+- Custom DocTypes
+- Client and Server Scripts
+- Workflow automation
+- REST API integrations
+
+**Stack:** Python · Frappe · ERPNext · JavaScript · MariaDB
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/tejastalole?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=111827"/>
+</a>
+
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?bgColor=%230D1B2A&textColor=%23ffffff&borderColor=%231BAEE1&qColor=%231BAEE1&aColor=%23a0d8ef&codeColor=%231BAEE1" alt="Jokes Card" />
-</p>
+<div align="center">
+
+## 🧩 CURRENT LEARNING JOURNEY
+
+</div>
+
+```text
+PYTHON & BACKEND
+       │
+       ▼
+LLM APPLICATION DEVELOPMENT
+       │
+       ▼
+LANGCHAIN & PROMPT ENGINEERING
+       │
+       ▼
+RETRIEVAL AUGMENTED GENERATION
+       │
+       ▼
+AI AGENTS & AUTOMATION
+       │
+       ▼
+INTELLIGENT REAL-WORLD APPLICATIONS
+```
+
+---
+
+<div align="center">
+
+## 📊 GITHUB COMMAND CENTER
+
+*Live repository statistics and coding activity.*
 
 <br/>
 
+<h2 align="center">📊 GitHub Analytics</h2>
+
 <p align="center">
-  <i>⚡ "Code is like humor. When you have to explain it, it's bad." — Cory House</i>
+  <img
+    src="https://streak-stats.demolab.com?user=tejastalole&theme=tokyonight&hide_border=true"
+    width="90%"
+  />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1B2A,1BAEE1&height=120&section=footer" width="100%"/>
+
+---
+
+<div align="center">
+
+
+
+
+---
+
+<div align="center">
+
+## 🤝 LET'S CONNECT
+
+**Have an interesting idea? Let's turn it into something real.**
+
+<br/>
+
+<a href="https://www.linkedin.com/in/tejas-talole/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:tejastalole7@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+<a href="https://github.com/tejastalole">
+<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Think+%E2%80%A2+Build+%E2%80%A2+Innovate;Code+Today.+Create+Tomorrow." />
+
+<br/>
+
+*Designed with curiosity. Built with code.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:31245D,50:102A43,100:080B18&height=130&section=footer" width="100%"/>
+
+</div>
